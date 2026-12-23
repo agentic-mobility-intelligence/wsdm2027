@@ -55,14 +55,14 @@ export const workshop = {
   ],
   audience: 'We welcome researchers and practitioners in data mining, recommendation, user modeling, agentic and multi-agent systems, and mobility applications.',
   participation: 'The half-day, in-person workshop combines invited talks, contributed talks, posters, and a panel.',
-  speakerAnnouncement: 'Prof. Lei Chen (HKUST(GZ)) and Prof. Yu Zheng (SJTU · JD.COM) will give invited talks. Panelists will be announced.',
+  speakerAnnouncement: 'Prof. Lei Chen (HKUST(GZ)), Prof. Yu Zheng (SJTU · JD.COM), and Assoc. Prof. Zhenliang Ma (KTH Royal Institute of Technology) will give invited talks. Panelists will be announced.',
 };
 
-// Speakers confirmed by the organizers. Talk titles, abstracts, and exact slots are pending.
+// Speakers confirmed by the organizers. Zhenliang Ma's title and abstract were supplied by the organizers.
 // Profiles and portraits: https://personal.hkust-gz.edu.cn/Chenlei/ (Lei Chen);
 // http://urban-computing.com/yuzheng (Yu Zheng, portrait taken from his public homepage).
-// Planned focus and timing follow the supplied invitations, not final talk abstracts.
-// Program, Speakers page and homepage notice all read from this array, so add a speaker here only.
+// Lei Chen and Yu Zheng's planned focus and timing follow the supplied invitations, not final talk abstracts.
+// Speakers without a time slot appear separately in the Program. Keep the homepage announcement in sync.
 export const invitedSpeakers = [
   {
     slug: 'lei-chen',
@@ -103,6 +103,24 @@ export const invitedSpeakers = [
       duration: '20 minutes, including Q&A',
       placement: 'After the poster break, immediately before Session 03: Interaction, Feedback & Closed-Loop Mobility Systems.',
     },
+  },
+  {
+    slug: 'zhenliang-ma',
+    name: 'Zhenliang Ma',
+    honorific: 'Assoc. Prof.',
+    initials: 'ZM',
+    institution: 'KTH Royal Institute of Technology, Stockholm',
+    shortInstitution: 'KTH Royal Institute of Technology',
+    role: 'Associate Professor',
+    division: 'Transport Planning Division',
+    department: 'Civil and Architectural Engineering Department',
+    // Official KTH profile portrait: https://www.kth.se/files/avatar/zhema
+    image: 'zhenliang-ma.jpg',
+    homepage: '',
+    biography: '',
+    talkTitle: 'Towards Behaviourally Grounded Mobility Agents: Learning and Decision-Making in Human Mobility',
+    abstract: 'As mobility agents increasingly influence travel decisions, their recommendations can reshape the very conditions under which they operate. How can we anticipate and account for such behavioural feedback? This talk explores how reinforcement learning, LLM-based traveller simulation and causal inference can contribute to the development of behaviourally grounded mobility agents. Drawing on empirical studies of passenger responses to fare incentives in Hong Kong and ongoing research on proactive travel recommendations in Stockholm, the talk highlights emerging research challenges in modelling human adaptation, evaluating agent decisions and understanding their collective consequences for transport systems.',
+    timing: null,
   },
 ];
 
