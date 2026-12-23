@@ -114,7 +114,7 @@ Built 5 static pages and the tentative calendar event.
 | Home | Workshop 简介、三个研究问题、About、Objectives、图示、主题、重要日期 | `content.mjs` + `home.mjs` |
 | Call for Papers | 完整 Topics、篇幅与格式、评审与发表说明、CMT 致谢、日期和投稿入口 | `content.mjs` + `build.mjs` 中的 `cfp()` |
 | Program | 暂定半天议程、Panel、日历下载 | `content.mjs` 中的 `schedule` + `build.mjs` 中的 `program()` |
-| Speakers | Lei Chen、Yu Zheng 两位邀请嘉宾的照片、简介、主页、预计报告方向和暂定时段 | `content.mjs` 中的 `invitedSpeakers` + `build.mjs` 中的 `speakers()` |
+| Speakers | Lei Chen、Yu Zheng、Zhenliang Ma 三位邀请嘉宾的资料、报告内容与时段状态 | `content.mjs` 中的 `invitedSpeakers` + `build.mjs` 中的 `speakers()` |
 | Organizers | 六位组织者、称谓、照片、单位、主页、邮箱及可展开简介 | `content.mjs` + `build.mjs` 中的 `committee()` |
 
 ## 3. 常见修改去哪里找
@@ -246,22 +246,26 @@ CFP 的 **Paper Format** 统一要求：所有论文使用英文和 ACM `sigconf
 
 Lei Chen 安排在开场之后、Session 01 之前（13:40–14:00 HKT）；Yu Zheng 安排在茶歇之后、Session 03 之前（15:30–15:50 HKT）。两场均为 20 分钟含问答，且都仍是暂定安排。Panelists 待公布。
 
-嘉宾数据集中在 `scripts/content.mjs` 的 `invitedSpeakers` 数组，数组顺序即 Speakers 页面和 Program 中 Invited Talk I / II 的顺序：
+另已加入第三位邀请嘉宾 **Assoc. Prof. Zhenliang Ma**，任职于 KTH Royal Institute of Technology（Stockholm）的 Transport Planning Division、Civil and Architectural Engineering Department。职务、单位、正式报告题目和摘要均按组织者提供的文字录入。题目为 **Towards Behaviourally Grounded Mobility Agents: Learning and Decision-Making in Human Mobility**，摘要原文完整保留。照片采用 [KTH 官方个人主页](https://www.kth.se/profile/zhema) 的头像，原图来源为 <https://www.kth.se/files/avatar/zhema>，保存为 `assets/img/zhenliang-ma.jpg`。具体时段尚未提供，显示 Time to be announced。Program 单独列出待排期报告，不为其编造时间或改动现有时段。
+
+嘉宾数据集中在 `scripts/content.mjs` 的 `invitedSpeakers` 数组，数组顺序对应 Speakers 页面上的展示顺序：
 
 | 字段 | 用途 |
 | --- | --- |
 | `slug` | 卡片锚点与标题 id（如 `speaker-yu-zheng`），新增嘉宾需唯一 |
 | `name`、`honorific`、`initials` | 姓名、称谓，以及照片缺失时占位框中的缩写 |
 | `institution`、`shortInstitution`、`role` | 页面上的单位全称与职务、Program 里的单位简写 |
+| `division`、`department` | 可选的所属部门与院系，显示在单位名称上方 |
 | `image` | `assets/img/` 下的照片文件名；若文件不存在会自动显示缩写占位框 |
-| `homepage`、`biography` | 官方个人主页和简短介绍 |
-| `talkTitle` | 当前为 `Title to be announced`，确认后填写正式题目 |
-| `focus` | 当前标为 Planned focus 的预计内容，不代表嘉宾已确认的摘要 |
-| `timing` | 开始、结束时间、时长和与相邻环节的先后关系 |
+| `homepage`、`biography` | 可选的官方个人主页和简短介绍；为空时不显示 |
+| `talkTitle` | 正式题目；未提供时为 `Title to be announced` |
+| `focus` | 尚未提供正式摘要时显示为 Planned focus 的预计内容 |
+| `abstract` | 正式摘要原文；提供后显示 Abstract，并隐藏预计内容和题目、摘要待公布提示 |
+| `timing` | 开始、结束时间、时长和先后关系；为 `null` 时显示待排期，不分配时长 |
 
 页面布局在 `scripts/build.mjs` 的 `speakers()`，样式在 `assets/css/refinements.css`。`timing.start` / `timing.end` 同时供 Program 的邀请报告行使用，行内容由 `content.mjs` 中的 `invitedTalk()` 生成；姓名和单位也从同一对象读取。首页提示由 `workshop.speakerAnnouncement` 管理；Panel 的待公布提示单独位于 `program()`。
 
-取得正式题目和摘要后，应更新 `talkTitle`、`focus`，并在 `speakers()` 中把 Planned focus 改为 Abstract、删除题目和摘要待公布提示；在 `schedule` 中更新相应说明。最终时段确认后，再移除 Speakers 的 Tentative 标签并核对 Program。增加第三位嘉宾时，在 `invitedSpeakers` 中追加一个对象，并在 `schedule` 的对应位置加一行 `invitedTalk(invitedSpeakers[2], 2)`，同时更新首页提示。
+取得正式题目和摘要后，更新 `talkTitle` 和 `abstract`，模板会自动显示正式摘要。无时段的嘉宾自动出现在 Program 的待排期区域。时段确定后，填写 `timing`，在 `schedule` 的相应位置加入 `invitedTalk(...)` 并更新该行的正式题目说明，核对时间冲突与相邻环节。增加嘉宾时同步更新首页提示和 Speakers 页面描述。
 
 ### 5.5 Program 与日历必须一起维护
 
@@ -429,6 +433,7 @@ GitHub Pages 的分支发布不会自动执行本项目的 `node scripts/build.m
 
 - 具体场地、最终时段和议程。
 - Lei Chen 与 Yu Zheng 两位教授的正式报告题目、摘要和最终时段，以及 panelists。
+- Zhenliang Ma 的报告时段；其正式报告题目、摘要和官方头像已加入。
 - Yu Zheng 教授当前单位与职务的正式表述（网站现按本人主页写作“上海交通大学”与“京东集团”），以及是否换用本人提供的照片。
 - 每篇至少三份评审的最终安排。
 - 如需公布，作者终稿期限与注册入口。
