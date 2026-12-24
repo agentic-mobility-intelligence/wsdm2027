@@ -242,7 +242,7 @@ CFP 的 **Paper Format** 统一要求：所有论文使用英文和 ACM `sigconf
 
 ### 5.4 嘉宾信息
 
-已根据组织者提供的信息加入两位邀请嘉宾：香港科技大学（广州）的 **Prof. Lei Chen**，以及上海交通大学与京东集团的 **Prof. Yu Zheng**。两人的职务、个人主页和照片分别来自其官方个人主页（Lei Chen：<https://personal.hkust-gz.edu.cn/Chenlei/>；Yu Zheng：<http://urban-computing.com/yuzheng>，照片取自该主页公开头像）；报告方向来自组织者提供的邀请函，尚不是正式摘要，报告题目及摘要仍待公布。
+已根据组织者提供的信息加入两位邀请嘉宾：香港科技大学（广州）的 **Prof. Lei Chen**，以及北京邮电大学人工智能学院院长、上海交通大学讲席教授 **Prof. Yu Zheng**。Yu Zheng 的学术任职依据[清华大学公共管理学院 2026 年 12 月 21 日的报道](https://www.sppm.tsinghua.edu.cn/info/1176/9632.htm)。两人的简介和照片来自其个人主页（Lei Chen：<https://personal.hkust-gz.edu.cn/Chenlei/>；Yu Zheng：<http://urban-computing.com/yuzheng>，照片取自该主页公开头像）；报告方向来自组织者提供的邀请函，尚不是正式摘要，报告题目及摘要仍待公布。
 
 Lei Chen 安排在开场之后、Session 01 之前（13:40–14:00 HKT）；Yu Zheng 安排在茶歇之后、Session 03 之前（15:30–15:50 HKT）。两场均为 20 分钟含问答，且都仍是暂定安排。Panelists 待公布。
 
@@ -434,7 +434,7 @@ GitHub Pages 的分支发布不会自动执行本项目的 `node scripts/build.m
 - 具体场地、最终时段和议程。
 - Lei Chen 与 Yu Zheng 两位教授的正式报告题目、摘要和最终时段，以及 panelists。
 - Zhenliang Ma 的报告时段；其正式报告题目、摘要和官方头像已加入。
-- Yu Zheng 教授当前单位与职务的正式表述（网站现按本人主页写作“上海交通大学”与“京东集团”），以及是否换用本人提供的照片。
+- Yu Zheng 教授是否换用本人提供的照片。
 - 每篇至少三份评审的最终安排。
 - 如需公布，作者终稿期限与注册入口。
 
