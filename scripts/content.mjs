@@ -55,7 +55,7 @@ export const workshop = {
   ],
   audience: 'We welcome researchers and practitioners in data mining, recommendation, user modeling, agentic and multi-agent systems, and mobility applications.',
   participation: 'The half-day, in-person workshop combines invited talks, contributed talks, posters, and a panel.',
-  speakerAnnouncement: 'Prof. Lei Chen (HKUST(GZ)), Prof. Yu Zheng (SJTU · JD.COM), and Assoc. Prof. Zhenliang Ma (KTH Royal Institute of Technology) will give invited talks. Panelists will be announced.',
+  speakerAnnouncement: 'Prof. Lei Chen (HKUST(GZ)), Prof. Yu Zheng (BUPT · SJTU), and Assoc. Prof. Zhenliang Ma (KTH Royal Institute of Technology) will give invited talks. Panelists will be announced.',
 };
 
 // Speakers confirmed by the organizers. Zhenliang Ma's title and abstract were supplied by the organizers.
@@ -89,12 +89,12 @@ export const invitedSpeakers = [
     name: 'Yu Zheng',
     honorific: 'Prof.',
     initials: 'YZ',
-    institution: 'Shanghai Jiao Tong University · JD.COM',
-    shortInstitution: 'SJTU · JD.COM',
-    role: 'Chair Professor · Vice President of JD.COM',
+    institution: 'Beijing University of Posts and Telecommunications · Shanghai Jiao Tong University',
+    shortInstitution: 'BUPT · SJTU',
+    role: 'Dean, School of Artificial Intelligence (BUPT) · Chair Professor (SJTU)',
     image: 'yu-zheng.webp',
     homepage: 'http://urban-computing.com/yuzheng',
-    biography: 'Prof. Zheng is an ACM Fellow and IEEE Fellow recognized for contributions to spatio-temporal data mining and urban computing. He is the author of Urban Computing (MIT Press) and Computing with Spatial Trajectories, has published over 200 refereed papers, and served as Editor-in-Chief of ACM Transactions on Intelligent Systems and Technology from 2015 to 2021. Before joining JD.COM he was a senior research manager at Microsoft Research, and he has led the deployment of urban computing systems in several Chinese cities.',
+    biography: 'Prof. Zheng is an ACM Fellow and IEEE Fellow recognized for contributions to spatio-temporal data mining and urban computing. He is the author of Urban Computing (MIT Press) and Computing with Spatial Trajectories, has published over 200 refereed papers, and served as Editor-in-Chief of ACM Transactions on Intelligent Systems and Technology from 2015 to 2021. His industry experience includes serving as Vice President of JD.COM and as a senior research manager at Microsoft Research. He has led the deployment of urban computing systems in several Chinese cities.',
     talkTitle: 'Title to be announced',
     focus: 'The talk is expected to consider how urban computing can move toward agentic and interactive intelligence: data-driven predictions and recommendations shape human decisions, generate behavioral responses, and continuously reshape the urban environment on which the next decisions are based. It may also outline the research challenges and opportunities this creates for the next generation of intelligent urban systems.',
     timing: {
